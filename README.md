@@ -1,5 +1,7 @@
 # piano-lab-cabinet
 
+> **This project has moved.** It now lives in [open-grand-piano](https://github.com/kdaquila/open-grand-piano), under [`cabinet/`](https://github.com/kdaquila/open-grand-piano/tree/main/cabinet), with its full history, as the cabinet of one open grand piano: the reference model, the FEM study, the real-time engine and the cabinet. This repository is archived and kept as the original record; its pull requests still read as they did.
+
 Furniture for a digital piano: a cabinet that holds a MIDI keyboard, a small PC, an amplifier, an audio interface and speakers, and looks like a piano in a living room, not like a studio. It was made for [piano-lab](https://github.com/kdaquila/piano-lab), a physically modelled piano, but nothing in it depends on piano-lab: it suits any piano software, or a keyboard's own sound played through the cabinet's speakers.
 
 The designs are 3D models built by scripts: **the script is the source of truth**. Claude writes and changes the scripts; the owner looks at the model, changes it and points at things in Blender itself, and Claude folds those changes back into the scripts.
